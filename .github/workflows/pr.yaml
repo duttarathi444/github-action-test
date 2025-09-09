@@ -1,0 +1,12 @@
+---
+name: "Update main through pr"
+on:
+  pull_request:
+    branches:
+      - main
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Hello to pr branch"
+        run: echo "Update main through pr"
